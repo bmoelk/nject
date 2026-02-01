@@ -1,0 +1,12 @@
+{
+    "nject": {
+        "mapping": {
+            "#page-title": "title",
+            "#main-heading": "heading",
+            "#content": "body"
+        }
+    },
+    "title": "Contact",
+    "heading": "Get in Touch",
+    "body": "<form><input type=\"text\" placeholder=\"Name\"><br><button>Submit</button></form>"
+}

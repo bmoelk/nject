@@ -1,0 +1,44 @@
+{
+  "name": "nject",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "nject": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "npm run clean && tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "html",
+    "injection",
+    "template",
+    "json",
+    "static-site-generator",
+    "nject"
+  ],
+  "author": "BMO",
+  "license": "MIT",
+  "description": "Inject JSON data into HTML templates via CSS selectors",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "commander": "^14.0.2",
+    "fs-extra": "^11.3.3",
+    "glob": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/glob": "^9.0.0",
+    "@types/node": "^25.1.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}

@@ -1,0 +1,12 @@
+{
+    "nject": {
+        "mapping": {
+            "#page-title": "title",
+            "#main-heading": "heading",
+            "#content": "body"
+        }
+    },
+    "title": "About Us",
+    "heading": "About Our Company",
+    "body": "<p>We build great things with TypeScript.</p><p>Our mission is to simplify static site generation.</p>"
+}

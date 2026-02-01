@@ -1,0 +1,14 @@
+{
+    "nject": {
+        "template": "special.html",
+        "mapping": {
+            "#page-title": "title",
+            "#main-heading": "heading",
+            "#content": "special"
+        }
+    },
+    "title": "Special Title",
+    "heading": "Special Heading",
+    "body": "<p>This content should not be injected.</p>",
+    "special": "<p>This is the correct content.</p>"
+}
